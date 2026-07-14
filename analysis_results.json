@@ -1,0 +1,210 @@
+{
+  "profile": {
+    "connections": 943626,
+    "unique_sources": 50,
+    "unique_destinations": 74,
+    "unique_pairs": 235,
+    "time_span_sec": 54420.4,
+    "time_span_human": "15.1 h",
+    "ot_connections": 7668,
+    "ot_fraction": 0.008,
+    "total_bytes": 250585081618
+  },
+  "ot_protocols": {
+    "S7 (Siemens) (102)": 6183,
+    "Modbus (502)": 706,
+    "DNP3 (20000)": 416,
+    "EtherNet/IP (I/O) (2222)": 198,
+    "EtherNet/IP (44818)": 116,
+    "BACnet (47808)": 21,
+    "OPC UA (4840)": 17,
+    "IEC 60870-5-104 (2404)": 11
+  },
+  "top_talkers": {
+    "192.168.2.199 \u2192 192.168.88.75": 143570,
+    "192.168.2.137 \u2192 192.168.88.60": 71919,
+    "192.168.2.137 \u2192 192.168.88.50": 70616,
+    "192.168.2.199 \u2192 192.168.88.85": 68540,
+    "192.168.2.199 \u2192 192.168.88.50": 58484,
+    "192.168.2.199 \u2192 192.168.88.60": 48410,
+    "192.168.2.22 \u2192 192.168.88.15": 48120,
+    "192.168.2.199 \u2192 192.168.88.130": 45563,
+    "192.168.2.22 \u2192 192.168.88.60": 36875,
+    "192.168.2.22 \u2192 192.168.88.30": 36583
+  },
+  "n_outliers": 18856,
+  "outliers": [
+    {
+      "time": "2015-10-21 22:10:34.995270014",
+      "source": "10.10.10.20",
+      "pair": "10.10.10.20 \u2192 10.10.10.10:102",
+      "protocol": "S7 (Siemens)",
+      "resp_role": "field device (PLC/RTU?)",
+      "orig_bytes": 5267097,
+      "resp_bytes": 2660150,
+      "duration": 53239.868,
+      "anomaly_score": 0.874
+    },
+    {
+      "time": "2015-10-22 12:37:52.872771025",
+      "source": "192.168.88.61",
+      "pair": "192.168.88.61 \u2192 192.168.88.1:53",
+      "protocol": "non-OT/unknown",
+      "resp_role": "host",
+      "orig_bytes": 36487,
+      "resp_bytes": 36487,
+      "duration": 2361.87,
+      "anomaly_score": 0.874
+    },
+    {
+      "time": "2015-10-22 09:03:57.222728968",
+      "source": "192.168.88.61",
+      "pair": "192.168.88.61 \u2192 192.168.88.1:53",
+      "protocol": "non-OT/unknown",
+      "resp_role": "host",
+      "orig_bytes": 145328,
+      "resp_bytes": 145328,
+      "duration": 9406.953,
+      "anomaly_score": 0.874
+    },
+    {
+      "time": "2015-10-22 12:15:08.509637117",
+      "source": "192.168.88.61",
+      "pair": "192.168.88.61 \u2192 192.168.88.1:53",
+      "protocol": "non-OT/unknown",
+      "resp_role": "host",
+      "orig_bytes": 11625,
+      "resp_bytes": 11625,
+      "duration": 751.268,
+      "anomaly_score": 0.874
+    },
+    {
+      "time": "2015-10-22 07:40:33.551497936",
+      "source": "192.168.88.61",
+      "pair": "192.168.88.61 \u2192 192.168.88.1:53",
+      "protocol": "non-OT/unknown",
+      "resp_role": "host",
+      "orig_bytes": 75702,
+      "resp_bytes": 75702,
+      "duration": 4902.235,
+      "anomaly_score": 0.874
+    },
+    {
+      "time": "2015-10-22 11:56:23.242403984",
+      "source": "192.168.88.61",
+      "pair": "192.168.88.61 \u2192 192.168.88.1:53",
+      "protocol": "non-OT/unknown",
+      "resp_role": "host",
+      "orig_bytes": 16461,
+      "resp_bytes": 16461,
+      "duration": 1063.073,
+      "anomaly_score": 0.874
+    },
+    {
+      "time": "2015-10-22 13:02:02.540731907",
+      "source": "77.245.33.76",
+      "pair": "77.245.33.76 \u2192 10.100.152.128:4500",
+      "protocol": "non-OT/unknown",
+      "resp_role": "host",
+      "orig_bytes": 863452,
+      "resp_bytes": 1530026,
+      "duration": 934.549,
+      "anomaly_score": 0.874
+    },
+    {
+      "time": "2015-10-21 22:10:35.635307074",
+      "source": "192.168.88.61",
+      "pair": "192.168.88.61 \u2192 192.168.88.1:53",
+      "protocol": "non-OT/unknown",
+      "resp_role": "host",
+      "orig_bytes": 527713,
+      "resp_bytes": 527713,
+      "duration": 34147.796,
+      "anomaly_score": 0.874
+    },
+    {
+      "time": "2015-10-22 10:20:01.898066998",
+      "source": "192.168.2.21",
+      "pair": "192.168.2.21 \u2192 192.168.88.60:22",
+      "protocol": "non-OT/unknown",
+      "resp_role": "field device (PLC/RTU?)",
+      "orig_bytes": 3037,
+      "resp_bytes": 4882,
+      "duration": 142.445,
+      "anomaly_score": 0.873
+    },
+    {
+      "time": "2015-10-22 11:51:50.188678026",
+      "source": "192.168.88.61",
+      "pair": "192.168.88.61 \u2192 192.168.88.1:53",
+      "protocol": "non-OT/unknown",
+      "resp_role": "host",
+      "orig_bytes": 2666,
+      "resp_bytes": 2666,
+      "duration": 170.75,
+      "anomaly_score": 0.873
+    },
+    {
+      "time": "2015-10-22 08:14:54.650419950",
+      "source": "192.168.2.166",
+      "pair": "192.168.2.166 \u2192 192.168.88.60:502",
+      "protocol": "Modbus",
+      "resp_role": "field device (PLC/RTU?)",
+      "orig_bytes": 1332,
+      "resp_bytes": 1127,
+      "duration": 221.803,
+      "anomaly_score": 0.873
+    },
+    {
+      "time": "2015-10-22 08:20:14.061207056",
+      "source": "192.168.2.166",
+      "pair": "192.168.2.166 \u2192 192.168.88.95:502",
+      "protocol": "Modbus",
+      "resp_role": "field device (PLC/RTU?)",
+      "orig_bytes": 1628632,
+      "resp_bytes": 148320,
+      "duration": 73.54,
+      "anomaly_score": 0.872
+    },
+    {
+      "time": "2015-10-22 11:52:18.738396883",
+      "source": "192.168.2.64",
+      "pair": "192.168.2.64 \u2192 192.168.88.60:0",
+      "protocol": "non-OT/unknown",
+      "resp_role": "field device (PLC/RTU?)",
+      "orig_bytes": 2296,
+      "resp_bytes": 2296,
+      "duration": 47.51,
+      "anomaly_score": 0.872
+    },
+    {
+      "time": "2015-10-22 07:44:15.870424986",
+      "source": "192.168.2.44",
+      "pair": "192.168.2.44 \u2192 192.168.88.20:0",
+      "protocol": "non-OT/unknown",
+      "resp_role": "field device (PLC/RTU?)",
+      "orig_bytes": 1680,
+      "resp_bytes": 1680,
+      "duration": 103.637,
+      "anomaly_score": 0.872
+    },
+    {
+      "time": "2015-10-22 09:33:00.230089903",
+      "source": "10.10.10.30",
+      "pair": "10.10.10.30 \u2192 10.10.10.10:102",
+      "protocol": "S7 (Siemens)",
+      "resp_role": "field device (PLC/RTU?)",
+      "orig_bytes": 418,
+      "resp_bytes": 254,
+      "duration": 11628.439,
+      "anomaly_score": 0.871
+    }
+  ],
+  "figures": [
+    "figures/01_ot_vs_nonot.png",
+    "figures/02_ot_protocols.png",
+    "figures/03_anomaly_scores.png",
+    "figures/04_timeline.png"
+  ],
+  "notes": "Unsupervised analysis: 'anomaly' = statistically unusual within this capture, not confirmed malicious. Outliers are leads for review."
+}
